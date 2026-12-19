@@ -1,7 +1,7 @@
 dependencies:
   ../../qt/qtdeclarative:
-    ref: d93dd575b4bf9909e369d19854db697cf317ff8a
+    ref: e15c0c185c49b0e1dcb563fee5c7755f91989b24
     required: true
   ../qttools:
-    ref: d4ba5a91b96b57fc56b5681b2ebac65f0d7faa65
+    ref: 456c40cfcb5c1fb3a4c0e46db15e68c1f5918975
     required: false
